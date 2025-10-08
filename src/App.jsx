@@ -5,6 +5,7 @@ import About from './pages/About'
 import Featured from './pages/Featured'
 import BePart from './pages/BePart'
 import Proccess from './pages/Proccess'
+import HugeLinks from './pages/HugeLinks'
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
       <Featured/>
       <BePart/>
       <Proccess/>
+      <HugeLinks/>
     </div>
   )
 }

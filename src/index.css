@@ -16,3 +16,40 @@
   padding-left: var(--padding-x);
   padding-right: var(--padding-x);
 }
+/* anims */
+
+.marquee {
+  position: relative;
+  width: 200%;
+  display: flex;
+}
+
+.track {
+  animation: scroll-left 15s linear infinite;
+  display: flex;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Mobile: auto-visible marquee instead of hover */
+@media (max-width: 768px) {
+  .marquee-container {
+    background-color: white !important;
+  }
+  .marquee-container h1 {
+    color: transparent !important;
+  }
+  .marquee-container .absolute {
+    opacity: 1 !important;
+  }
+}
+
+
+
