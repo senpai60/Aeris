@@ -4,6 +4,11 @@
 * {
   font-family: "Poppins", sans-serif;
 }
+::selection{
+  background-color: white;
+  color: black;
+  font-size: 2px;
+}
 :root{
   --padding-x:30px
 }
