@@ -48,7 +48,7 @@ function Home() {
     >
       {/* main content from here */}
 
-      <div className="top-right w-102 h-100 absolute z-10 right-0 top-30 main-px text-zinc-900">
+      <div className="top-right bottom-10  md:w-102 md:h-100 absolute md:z-10 md:right-32 md:top-30 main-px text-zinc-900">
         {topRightH.map((text, i) => (
           <h1
             onClick={() => changeCardData(i)}
@@ -68,7 +68,7 @@ function Home() {
 
         <HomeCard cardData={cardData} cardDataIndex={cardDataIndex} />
       </div>
-      <div className="bot-left w-120 absolute bottom-15 main-px text-zinc-900">
+      <div className="bot-left bottom-130 md:w-120 absolute md:bottom-15 main-px text-zinc-900">
         <h1 className="font-medium text-3xl">
           Crafting experiences that spark emotion.
         </h1>

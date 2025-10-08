@@ -37,9 +37,9 @@ function HomeCard({cardData,cardDataIndex}) {
   },[cardDataIndex])
     
   return (
-    <div className="home-img-card w-full bg-zinc-950 mt-10 p-1 text-zinc-200 text-md">
-      <div style={{backgroundImage:`url(${cardData[cardDataIndex].img})`}} className="card-img w-full h-[8vw] bg-zinc-50 bg-center bg-cover"></div>
-      <p className="card-text text-[.8vw] mt-5 font-light">
+    <div className="home-img-card  w-full bg-zinc-950 mt-10 p-1 text-zinc-200 text-md">
+      <div style={{backgroundImage:`url(${cardData[cardDataIndex].img})`}} className="card-img w-full h-[25vw] md:h-[8vw] bg-zinc-50 bg-center bg-cover"></div>
+      <p className="card-text text-1xl md:text-[.8vw] mt-5 font-light">
         {cardData[cardDataIndex].p}
       </p>
 
